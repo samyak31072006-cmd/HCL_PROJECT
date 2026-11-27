@@ -1,0 +1,81 @@
+================================================================================
+IPL CRICKET PLAYER PERFORMANCE ANALYTICS - DATASET INFORMATION
+================================================================================
+
+1. DATASET PROVENANCE & SOURCE:
+--------------------------------------------------------------------------------
+- Primary Source: Cricsheet.org (Official Open Cricket Data Archive)
+  URL: https://cricsheet.org/downloads/
+- Secondary / Reference Archive: Kaggle "IPL Complete Dataset (2008-2020)" by Patrick Bhardwaj (patrickb1912)
+  URL: https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020
+- Format: Ball-by-ball delivery records (deliveries.csv) and match summary records (matches.csv).
+
+2. SEASON SCOPE & COVERAGE:
+--------------------------------------------------------------------------------
+- Tournament: Indian Premier League (IPL) Men's Competition
+- Seasons Covered: 2008 through 2020 (13 consecutive seasons)
+  * 2008 (Inaugural Season)
+  * 2009 (South Africa)
+  * 2010 (India)
+  * 2011 (10 teams expansion)
+  * 2012 (9 teams)
+  * 2013 (9 teams)
+  * 2014 (India / UAE)
+  * 2015 (India)
+  * 2016 (Gujarat Lions & Rising Pune Supergiants debut)
+  * 2017 (India)
+  * 2018 (CSK & RR return)
+  * 2019 (India)
+  * 2020 (UAE Autumn tournament, concluded Nov 10, 2020)
+- Total Matches: 816 official matches
+- Total Ball-by-Ball Deliveries: 193,617 deliveries
+
+3. FILE SCHEMAS & COLUMN DEFINITIONS:
+--------------------------------------------------------------------------------
+A. matches.csv (816 rows x 13 columns):
+   - id: Unique match identifier (links to match_id in deliveries.csv)
+   - season: Tournament season year (2008 to 2020)
+   - city: Host city where the match was played
+   - date: Match date in YYYY-MM-DD format
+   - team1: First named team / batting first (or toss winner)
+   - team2: Second named team / fielding first
+   - toss_winner: Team that won the pre-match coin toss
+   - toss_decision: Decision taken by toss winning captain ('bat' or 'field')
+   - winner: Winning team name
+   - result: Victory margin type ('runs', 'wickets', 'tie', 'no result')
+   - result_margin: Numerical margin of victory (runs or wickets)
+   - player_of_match: Official Man of the Match recipient
+   - venue: Stadium / ground name
+
+B. deliveries.csv (193,617 rows x 21 columns):
+   - match_id: Foreign key referencing matches.csv (id)
+   - inning: Match innings number (1, 2, or 3/4 for Super Overs)
+   - batting_team: Team currently batting
+   - bowling_team: Team currently fielding/bowling
+   - over: Over number (0 to 19 in standard 20-over T20 cricket)
+   - ball: Ball count within the over (1 to 6+)
+   - batsman: Name of the striker / batsman facing the ball
+   - non_striker: Name of the partner batsman at the non-striker's end
+   - bowler: Name of the bowler delivering the ball
+   - is_super_over: Binary flag (1 if super over delivery, 0 otherwise)
+   - wide_runs: Extra runs conceded due to wide ball
+   - bye_runs: Extra runs conceded due to bye
+   - legbye_runs: Extra runs conceded due to leg bye
+   - noball_runs: Extra runs conceded due to no ball
+   - penalty_runs: Penalty runs awarded
+   - batsman_runs: Runs scored directly off the bat by the striker
+   - extra_runs: Sum of wide + noball + bye + legbye + penalty
+   - total_runs: batsman_runs + extra_runs
+   - player_dismissed: Name of the player dismissed on this ball (if any)
+   - dismissal_kind: Mode of dismissal ('caught', 'bowled', 'run out', 'lbw', etc.)
+   - fielder: Name of the fielder involved in the dismissal (if any)
+
+4. DATA QUALITY & INTEGRITY STANDARDS:
+--------------------------------------------------------------------------------
+- All player statistics, runs, wickets, averages, and strike rates are strictly calculated from these authentic ball-by-ball records.
+- Zero synthetic, randomized, or fabricated numbers are used.
+- All bowling metrics distinguish between total wickets and bowler-creditable wickets (excluding run outs, retired hurt/out, and obstructing the field).
+- Balls faced in batting calculations strictly exclude wides and count no-balls.
+- Legal bowling balls strictly exclude wides and no-balls.
+- Undefined averages (zero dismissals or zero wickets) are preserved as NULL / blank rather than forcing a divide-by-zero or arbitrary 0.0.
+================================================================================

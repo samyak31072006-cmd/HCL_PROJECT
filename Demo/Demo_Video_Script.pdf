@@ -1,0 +1,619 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 7198 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F2 18 Tf
+0.06 0.09 0.16 rg
+50 770 Td
+(3-MINUTE PROJECT DEMO SCRIPT) Tj
+ET
+BT
+/F1 11 Tf
+1.0 0.42 0.0 rg
+50 748 Td
+(Speaking Notes, Navigation Cues & Academic Viva Defense) Tj
+ET
+1.0 0.42 0.0 rg
+50 734 495 1.5 re f
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 705 Td
+(1. Video Recording Cues & Timestamp Overview) Tj
+ET
+0.85 0.88 0.92 rg
+50 700 495 1 re f
+0.06 0.09 0.16 rg
+50 669 495 17 re f
+BT
+/F2 8.5 Tf
+1 1 1 rg
+54 673 Td
+(Timestamp) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+129 673 Td
+(Segment Title) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+239 673 Td
+(Visual to Display on Screen) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+389 673 Td
+(Core Message / Script Target) Tj
+ET
+0.85 0.88 0.92 rg
+50 652 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 656 Td
+(0:00 - 0:25) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+129 656 Td
+(Project Introduction) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+239 656 Td
+(Title Slide / README.md) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+389 656 Td
+(Welcome, student intro, proble) Tj
+ET
+0.95 0.96 0.98 rg
+50 635 495 17 re f
+0.85 0.88 0.92 rg
+50 635 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 639 Td
+(0:25 - 0:55) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+129 639 Td
+(Data Cleaning & Python) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+239 639 Td
+(clean_and_analyse.py / Jupyter) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+389 639 Td
+(Ingestion of 193K rows, dedupl) Tj
+ET
+0.85 0.88 0.92 rg
+50 618 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 622 Td
+(0:55 - 1:25) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+129 622 Td
+(Oracle SQL Architecture) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+239 622 Td
+(01_create_tables.sql / SQL Dev) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+389 622 Td
+(Star Schema, DIM & FACT tables) Tj
+ET
+0.95 0.96 0.98 rg
+50 601 495 17 re f
+0.85 0.88 0.92 rg
+50 601 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 605 Td
+(1:25 - 2:05) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+129 605 Td
+(Power BI Interactive Demo) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+239 605 Td
+(IPL Overview & Batting Pages) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+389 605 Td
+(KPI cards, dark navy theme, to) Tj
+ET
+0.85 0.88 0.92 rg
+50 584 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 588 Td
+(2:05 - 2:35) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+129 588 Td
+(Player Comparison Page) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+239 588 Td
+(Page 4 Player Comparison) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+389 588 Td
+(Side-by-side Kohli vs Sharma, ) Tj
+ET
+0.95 0.96 0.98 rg
+50 567 495 17 re f
+0.85 0.88 0.92 rg
+50 567 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 571 Td
+(2:35 - 3:00) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+129 571 Td
+(Validation & Conclusion) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+239 571 Td
+(Official_Player_Validation.xls) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+389 571 Td
+(Validation against iplt20.com,) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 549 Td
+(2. Word-for-Word Presenter Speaking Notes) Tj
+ET
+0.85 0.88 0.92 rg
+50 544 495 1 re f
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 530 Td
+(Segment 1: Introduction \(0:00 - 0:25\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 514 Td
+("Hello everyone and respected professors. My name is [Your Name], second-year B.Tech) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 500 Td
+(Computer Science student. Today I am presenting my project: IPL Cricket Player Performance) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 486 Td
+(Analytics Dashboard. The objective of this project is to take 13 seasons of authentic) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 472 Td
+(ball-by-ball IPL data--comprising 816 matches and over 193,000 deliveries--clean and model it) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 458 Td
+(using Python and Oracle SQL, and build an interactive sports analytics dashboard in Power BI) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 444 Td
+(to evaluate player consistency and tactical matchups.") Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 424 Td
+(Segment 2: Python Data Engineering \(0:25 - 0:55\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 408 Td
+("Turning to our Python pipeline in clean_and_analyse.py: Raw cricket data contains nuances) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 394 Td
+(that standard business datasets do not. For instance, in cricket scoring rules, balls faced) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 380 Td
+(must exclude wides but count no-balls. Batting average must be calculated as total runs) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 366 Td
+(divided by dismissals--not total innings. And for bowlers, wickets must strictly exclude run) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 352 Td
+(outs and retired hurt dismissals. Our automated Python pipeline handles data deduplication,) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 338 Td
+(missing city imputation, and exports six sanitized dimensional tables with zero data loss.") Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 318 Td
+(Segment 3: Oracle SQL Star Schema \(0:55 - 1:25\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 302 Td
+("In our Oracle SQL implementation, we designed a Star Schema centered on the FACT_DELIVERY) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 288 Td
+(table, connected to DIM_MATCH, DIM_PLAYER, DIM_SEASON, and DIM_VENUE. In script) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 274 Td
+(05_player_rankings.sql, we leveraged analytical window functions--specifically DENSE_RANK\(\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 260 Td
+(OVER \(PARTITION BY season ORDER BY runs DESC\). We chose DENSE_RANK over standard RANK so) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 246 Td
+(that players with tied scores receive identical ranks without skipping subsequent rank) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 232 Td
+(numbers.") Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 212 Td
+(Segment 4: Power BI Dashboard & Visuals \(1:25 - 2:05\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 196 Td
+("Now looking at our Power BI Dashboard: We implemented a modern dark navy background) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 182 Td
+(\(#0F172A\) with energetic orange accents \(#FF6B00\). On Page 1, our KPI cards show 816) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 168 Td
+(matches, 245,000+ total runs, and 807 unique players. Page 2 presents batting consistency,) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 154 Td
+(featuring a scatter plot correlating Strike Rate against Batting Average where users can) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 140 Td
+(easily identify elite outliers like AB de Villiers and David Warner.") Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 120 Td
+(Segment 5: Player Comparison & Validation \(2:05 - 2:45\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 104 Td
+("On Page 4, we built an interactive Player Comparison tool utilizing disconnected DAX) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 90 Td
+(slicers. When we select Virat Kohli and Rohit Sharma, our DAX measures dynamically) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 76 Td
+(recalculate runs, averages, boundaries, and season-by-season trajectories side-by-side.) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2874 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 770 Td
+(Furthermore, in Official_Player_Validation.xlsx, we benchmarked our calculations against) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 756 Td
+(official iplt20.com records for 5 iconic players--achieving a 100% exact match for MS Dhoni) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 742 Td
+(and Sunil Narine, and over 99.8% parity for Kohli and Rohit Sharma.") Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 722 Td
+(Segment 6: Conclusion \(2:45 - 3:00\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 706 Td
+("In conclusion, this project demonstrates end-to-end proficiency across Python data) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 692 Td
+(engineering, Oracle SQL database architecture, and Power BI visualization. Everything is) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 678 Td
+(fully tested, documented, and packaged for submission. Thank you!") Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 650 Td
+(3. Anticipated Viva Questions & Model Answers) Tj
+ET
+0.85 0.88 0.92 rg
+50 645 495 1 re f
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 631 Td
+(- Q1: Why did you use DENSE_RANK\(\) instead of RANK\(\)?: Model Answer: In sports rankings,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 617 Td
+(if two players are tied for Rank 1, standard RANK\(\) assigns both 1, but skips the next) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 603 Td
+(rank to 3. DENSE_RANK\(\) assigns 1 to both, and the next player receives Rank 2. This is) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 589 Td
+(essential for sports podiums.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 572 Td
+(- Q2: Why is Batting Average not simply Runs / Innings?: Model Answer: In cricket, if a) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 558 Td
+(player remains Not Out, they did not lose their wicket. Dividing by total innings would) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 544 Td
+(artificially penalize finishers who often remain not out. Dividing by times dismissed) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 530 Td
+(reflects true scoring efficiency per wicket lost.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 513 Td
+(- Q3: How do your disconnected slicers work in Power BI?: Model Answer: We created) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 499 Td
+(independent tables 'Player1_Selection' and 'Player2_Selection' without relationships to) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 485 Td
+(the fact table. We then used DAX TREATAS\(\) and SELECTEDVALUE\(\) to filter deliveries_clean) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 471 Td
+(dynamically for each player.) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000408 00000 n 
+0000007657 00000 n 
+0000007799 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10724
+%%EOF

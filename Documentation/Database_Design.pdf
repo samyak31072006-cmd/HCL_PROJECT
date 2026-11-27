@@ -1,0 +1,457 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4615 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F2 18 Tf
+0.06 0.09 0.16 rg
+50 770 Td
+(DATABASE ARCHITECTURE & STAR SCHEMA DESIGN) Tj
+ET
+BT
+/F1 11 Tf
+1.0 0.42 0.0 rg
+50 748 Td
+(Relational Modeling for High-Performance Cricket Analytics) Tj
+ET
+1.0 0.42 0.0 rg
+50 734 495 1.5 re f
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 705 Td
+(1. Dimensional Modeling Strategy \(Star Schema\)) Tj
+ET
+0.85 0.88 0.92 rg
+50 700 495 1 re f
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 686 Td
+(Traditional 3NF relational normalization is optimized for high-frequency OLTP write) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 672 Td
+(operations. However, analytical querying in sports analytics involves heavy multi-table) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 658 Td
+(aggregations, window rankings, and multi-season filtering. A Star Schema architecture was) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 644 Td
+(selected to minimize JOIN complexity, enable fast star-transform query execution in Oracle) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 630 Td
+(SQL, and align seamlessly with Power BI's Tabular Engine.) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 602 Td
+(2. Schema Table Specifications) Tj
+ET
+0.85 0.88 0.92 rg
+50 597 495 1 re f
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 583 Td
+(A. Central Fact Table: FACT_DELIVERY \(193,617 Rows\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 567 Td
+(Grain: Exactly one row per individual ball delivered in IPL history.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 547 Td
+(- Primary Key: delivery_id \(NUMBER\(12\), generated via Oracle sequence SEQ_DELIVERY_ID\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 530 Td
+(- Foreign Keys: match_id REFERENCES DIM_MATCH\(match_id\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 513 Td
+(- Degenerate Dimensions: inning \(1-4\), over_num \(0-19\), ball_num \(1-11\), is_super_over) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 499 Td
+(\(0/1\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 482 Td
+(- Measures: batsman_runs, wide_runs, noball_runs, bye_runs, legbye_runs, penalty_runs,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 468 Td
+(extra_runs, total_runs) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 451 Td
+(- Attributes: batsman_name, non_striker_name, bowler_name, player_dismissed,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 437 Td
+(dismissal_kind, fielder) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 420 Td
+(B. Dimension Table: DIM_MATCH \(816 Rows\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 404 Td
+(Grain: Exactly one row per completed or scheduled IPL match.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 384 Td
+(- Primary Key: match_id \(NUMBER\(10\)\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 367 Td
+(- Foreign Keys: season_year REFERENCES DIM_SEASON\(season_year\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 350 Td
+(- Attributes: match_date, venue_name, city, team1, team2, toss_winner, toss_decision,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 336 Td
+(winner, result_type, result_margin, player_of_match) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 319 Td
+(C. Dimension Table: DIM_PLAYER \(807 Rows\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 303 Td
+(Grain: Exactly one row per unique cricket player participating in IPL 2008-2020.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 283 Td
+(- Primary Key: player_id \(NUMBER\(5\), generated via SEQ_PLAYER_ID\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 266 Td
+(- Attributes: player_name \(UNIQUE\), primary_role \(Batsman, Bowler, All-Rounder,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 252 Td
+(Wk-Batsman\)) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 235 Td
+(D. Dimension Table: DIM_SEASON \(13 Rows\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 219 Td
+(Grain: Exactly one row per tournament season \(2008 to 2020\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 199 Td
+(- Primary Key: season_year \(NUMBER\(4\)\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 182 Td
+(- Attributes: total_matches, champion_team, orange_cap_player, purple_cap_player) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 165 Td
+(E. Dimension Table: DIM_VENUE \(36 Rows\)) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 149 Td
+(Grain: Exactly one row per cricket stadium hosting IPL encounters.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 129 Td
+(- Primary Key: venue_id \(NUMBER\(5\), generated via SEQ_VENUE_ID\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 112 Td
+(- Attributes: venue_name \(UNIQUE\), city, country) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2648 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 762 Td
+(3. Performance Indexing & Constraint Strategy) Tj
+ET
+0.85 0.88 0.92 rg
+50 757 495 1 re f
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 743 Td
+(To ensure sub-second response times for complex analytical queries, the following B-Tree) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 729 Td
+(indexes were designed:) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 709 Td
+(- IDX_DELIV_MATCH: Index on FACT_DELIVERY\(match_id\) for rapid match aggregation.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 692 Td
+(- IDX_DELIV_BATSMAN: Index on FACT_DELIVERY\(batsman_name\) for instant player batting) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 678 Td
+(lookups.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 661 Td
+(- IDX_DELIV_BOWLER: Index on FACT_DELIVERY\(bowler_name\) for rapid bowling metric) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 647 Td
+(computation.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 630 Td
+(- IDX_DELIV_DISMISSED: Index on FACT_DELIVERY\(player_dismissed\) for calculating dismissals) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 616 Td
+(and averages.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 599 Td
+(- IDX_MATCH_SEASON: Index on DIM_MATCH\(season_year\) for season-slicing filters.) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 574 Td
+(4. Analytical Database Views) Tj
+ET
+0.85 0.88 0.92 rg
+50 569 495 1 re f
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 555 Td
+(Four production database views encapsulate complex business logic and cricket scoring rules:) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 535 Td
+(- VW_BATTING_CAREER: Aggregates career matches, innings, runs, batting average, strike) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 521 Td
+(rate, 4s, 6s, 50s, 100s.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 504 Td
+(- VW_BOWLING_CAREER: Aggregates career overs, runs conceded, bowler-creditable wickets,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 490 Td
+(economy rate, average, dot balls.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 473 Td
+(- VW_PLAYER_SEASON_STATS: Provides dual-threat batting and bowling records per player per) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 459 Td
+(season.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 442 Td
+(- VW_SEASON_SUMMARY: Encapsulates macro tournament statistics, run rates, champions, and) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 428 Td
+(cap winners.) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000408 00000 n 
+0000005074 00000 n 
+0000005216 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+7915
+%%EOF

@@ -1,0 +1,15 @@
+# Core Data Manipulation and Numerical Computing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Jupyter Notebook Environment for interactive data cleaning
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.20.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Excel Utilities
+openpyxl>=3.1.0

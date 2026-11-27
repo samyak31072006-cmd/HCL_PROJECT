@@ -1,0 +1,417 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4642 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F2 18 Tf
+0.06 0.09 0.16 rg
+50 770 Td
+(CRICKET KPI TECHNICAL DEFINITIONS) Tj
+ET
+BT
+/F1 11 Tf
+1.0 0.42 0.0 rg
+50 748 Td
+(Mathematical Formulations, Calculation Rules & Edge Cases) Tj
+ET
+1.0 0.42 0.0 rg
+50 734 495 1.5 re f
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 705 Td
+(1. Batting Analytics KPIs) Tj
+ET
+0.85 0.88 0.92 rg
+50 700 495 1 re f
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 686 Td
+(A. Total Batting Runs) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 670 Td
+(Definition: Cumulative runs scored directly off the batsman's bat.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 650 Td
+(- Formula: Total Runs = SUM\(batsman_runs\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 633 Td
+(- Scoring Rule: Excludes all extras \(wides, no-balls, byes, leg-byes, and penalty runs\).) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 616 Td
+(B. Balls Faced) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 600 Td
+(Definition: Total legal and no-ball deliveries faced by the striker.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 580 Td
+(- Formula: Balls Faced = COUNT\(deliveries WHERE wide_runs == 0\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 563 Td
+(- Edge Case Rule: Wides do NOT count as balls faced because the delivery was unplayable) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 549 Td
+(outside guidelines. No-balls DO count as balls faced.) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 532 Td
+(C. Batting Average) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 516 Td
+(Definition: The average number of runs scored before the batsman loses their wicket.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 496 Td
+(- Formula: Batting Average = Total Runs / Times Dismissed) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 479 Td
+(- Edge Case Rule: Times Dismissed = Total Innings - Not Out Innings. When Times Dismissed) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 465 Td
+(is 0, the average is mathematically undefined and displayed as blank/NULL \(never replace) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 451 Td
+(with zero or total runs\).) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 434 Td
+(D. Batting Strike Rate) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 418 Td
+(Definition: The scoring pace of a batsman per 100 deliveries faced.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 398 Td
+(- Formula: Strike Rate = \(Total Runs / Balls Faced\) * 100) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 381 Td
+(- Qualification Threshold: Minimum 500 balls faced to qualify for historical power-hitter) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 367 Td
+(leaderboards.) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 350 Td
+(E. Boundary Run Percentage) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 334 Td
+(Definition: Proportion of a player's career runs scored through 4s and 6s.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 314 Td
+(- Formula: Boundary % = [ \(Total Fours * 4\) + \(Total Sixes * 6\) ] / Total Runs * 100) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 289 Td
+(2. Bowling Analytics KPIs) Tj
+ET
+0.85 0.88 0.92 rg
+50 284 495 1 re f
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 270 Td
+(A. Bowler-Creditable Wickets) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 254 Td
+(Definition: Dismissals directly credited to the bowler's bowling record.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 234 Td
+(- Included Dismissals: Bowled, Caught, Caught & Bowled, LBW, Stumped, Hit Wicket.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 217 Td
+(- Excluded \(Fielding Dismissals\): Run Out, Retired Hurt, Retired Out, Obstructing the) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 203 Td
+(Field. These are fielding/stoppage events and must never inflate bowling totals.) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 186 Td
+(B. Legal Deliveries Bowled) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 170 Td
+(Definition: Deliveries that count toward completing the 6-ball over.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 150 Td
+(- Formula: Legal Balls = COUNT\(deliveries WHERE wide_runs == 0 AND noball_runs == 0\)) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 133 Td
+(C. Runs Conceded) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 117 Td
+(Definition: All runs charged against the bowler's individual analysis.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 97 Td
+(- Formula: Runs Conceded = SUM\(batsman_runs + wide_runs + noball_runs\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 80 Td
+(- Exclusion Rule: Byes and Leg-byes represent wicketkeeping/fielding lapses and are) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1757 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 770 Td
+(strictly excluded from runs conceded.) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 753 Td
+(D. Bowling Economy Rate) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 737 Td
+(Definition: Average runs conceded per 6 legal balls \(per completed over\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 717 Td
+(- Formula: Economy Rate = Runs Conceded / \(Legal Balls / 6.0\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 700 Td
+(- Qualification Threshold: Minimum 250 overs \(1,500 legal balls\) to qualify for all-time) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 686 Td
+(economy rankings.) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 669 Td
+(E. Bowling Average & Strike Rate) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 653 Td
+(- Bowling Average: Runs Conceded / Wickets. Lower indicates fewer runs conceded per) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 639 Td
+(dismissal.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 622 Td
+(- Bowling Strike Rate: Legal Balls / Wickets. Lower indicates fewer deliveries needed to) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 608 Td
+(take a wicket.) Tj
+ET
+BT
+/F2 10.5 Tf
+1.0 0.42 0.0 rg
+50 591 Td
+(F. Dot Ball Percentage) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 575 Td
+(Definition: Percentage of legal deliveries where zero runs were scored.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 555 Td
+(- Formula: Dot Ball % = \(Dot Balls / Legal Balls\) * 100) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000408 00000 n 
+0000005101 00000 n 
+0000005243 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+7051
+%%EOF

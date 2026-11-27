@@ -1,0 +1,250 @@
+/*
+================================================================================
+POWER BI DAX MEASURES REPOSITORY
+PROJECT: IPL Cricket Player Performance Analytics Dashboard
+AUTHOR: B.Tech CSE Student (Second Year Project)
+DESIGN THEME: Dark Navy Background (#0F172A) & Orange Accents (#FF6B00)
+================================================================================
+Instructions:
+In Power BI Desktop, click "New Measure" under the Modeling tab, copy the formula,
+and paste it. Organize all measures into a dedicated table named '_DAX Measures'.
+================================================================================
+*/
+
+-- =============================================================================
+-- SECTION 1: CORE TOURNAMENT KPI MEASURES (PAGE 1: OVERVIEW)
+-- =============================================================================
+
+// Measure 1: Total IPL Matches Played
+Total Matches = 
+DISTINCTCOUNT(matches_clean[id])
+
+// Measure 2: Total Tournament Runs Scored (Off bat + Extras)
+Total Tournament Runs = 
+SUM(deliveries_clean[total_runs])
+
+// Measure 3: Total Bowler-Creditable Wickets
+// Excludes Run Out, Retired Hurt/Out, and Obstructing the Field
+Total Wickets = 
+CALCULATE(
+    COUNTROWS(deliveries_clean),
+    deliveries_clean[dismissal_kind] <> BLANK(),
+    NOT(LOWER(deliveries_clean[dismissal_kind]) IN {
+        "run out", 
+        "retired hurt", 
+        "retired out", 
+        "obstructing the field"
+    })
+)
+
+// Measure 4: Total Unique Players Participating
+Total Players = 
+VAR Batters = VALUES(deliveries_clean[batsman])
+VAR Bowlers = VALUES(deliveries_clean[bowler])
+RETURN
+COUNTROWS(DISTINCT(UNION(Batters, Bowlers)))
+
+// Measure 5: Number of IPL Seasons
+Number of Seasons = 
+DISTINCTCOUNT(matches_clean[season])
+
+// Measure 6: Average Runs per Match
+Average Runs per Match = 
+DIVIDE([Total Tournament Runs], [Total Matches], 0)
+
+
+-- =============================================================================
+-- SECTION 2: BATTING ANALYTICS MEASURES (PAGE 2: BATTING ANALYSIS)
+-- =============================================================================
+
+// Measure 7: Total Batting Runs (Runs scored strictly off the bat)
+Total Batting Runs = 
+SUM(deliveries_clean[batsman_runs])
+
+// Measure 8: Balls Faced by Batsmen (Excludes Wides, Includes No-balls)
+Balls Faced = 
+CALCULATE(
+    COUNTROWS(deliveries_clean),
+    deliveries_clean[wide_runs] = 0
+)
+
+// Measure 9: Total Batting Dismissals
+Total Dismissals = 
+CALCULATE(
+    COUNTROWS(deliveries_clean),
+    deliveries_clean[player_dismissed] <> BLANK()
+)
+
+// Measure 10: Batting Average
+// Formula: Total Runs / Number of Times Dismissed (Blank if not dismissed)
+Batting Average = 
+VAR Runs = [Total Batting Runs]
+VAR Outs = [Total Dismissals]
+RETURN
+IF(Outs > 0, ROUND(DIVIDE(Runs, Outs), 2), BLANK())
+
+// Measure 11: Batting Strike Rate
+// Formula: (Total Runs / Balls Faced) * 100
+Batting Strike Rate = 
+VAR Runs = [Total Batting Runs]
+VAR Balls = [Balls Faced]
+RETURN
+IF(Balls > 0, ROUND(DIVIDE(Runs, Balls) * 100, 2), 0.00)
+
+// Measure 12: Total Fours (4s)
+Total Fours = 
+CALCULATE(
+    COUNTROWS(deliveries_clean),
+    deliveries_clean[batsman_runs] = 4
+)
+
+// Measure 13: Total Sixes (6s)
+Total Sixes = 
+CALCULATE(
+    COUNTROWS(deliveries_clean),
+    deliveries_clean[batsman_runs] = 6
+)
+
+// Measure 14: Boundary Run Percentage
+// Measures dependency on boundaries vs running between the wickets
+Boundary Run Percentage = 
+VAR BoundaryRuns = ([Total Fours] * 4) + ([Total Sixes] * 6)
+VAR TotalRuns = [Total Batting Runs]
+RETURN
+IF(TotalRuns > 0, ROUND(DIVIDE(BoundaryRuns, TotalRuns) * 100, 2), 0.00)
+
+// Measure 15: Highest Individual Innings Score
+Highest Innings Score = 
+MAXX(
+    SUMMARIZE(
+        deliveries_clean,
+        deliveries_clean[match_id],
+        deliveries_clean[inning],
+        deliveries_clean[batsman],
+        "InningsRuns", SUM(deliveries_clean[batsman_runs])
+    ),
+    [InningsRuns]
+)
+
+
+-- =============================================================================
+-- SECTION 3: BOWLING ANALYTICS MEASURES (PAGE 3: BOWLING ANALYSIS)
+-- =============================================================================
+
+// Measure 16: Legal Deliveries Bowled (Excludes Wides and No-balls)
+Legal Balls Bowled = 
+CALCULATE(
+    COUNTROWS(deliveries_clean),
+    deliveries_clean[wide_runs] = 0,
+    deliveries_clean[noball_runs] = 0
+)
+
+// Measure 17: Overs Bowled (Standard Decimal overs: Legal Balls / 6)
+Overs Bowled = 
+ROUND(DIVIDE([Legal Balls Bowled], 6), 1)
+
+// Measure 18: Runs Conceded by Bowler
+// Includes batsman runs + wides + noballs; excludes byes and legbyes
+Runs Conceded = 
+CALCULATE(
+    SUM(deliveries_clean[batsman_runs]) + 
+    SUM(deliveries_clean[wide_runs]) + 
+    SUM(deliveries_clean[noball_runs])
+)
+
+// Measure 19: Bowling Economy Rate
+// Formula: Runs Conceded / Overs Bowled
+Bowling Economy Rate = 
+VAR Runs = [Runs Conceded]
+VAR Overs = [Overs Bowled]
+RETURN
+IF(Overs > 0, ROUND(DIVIDE(Runs, Overs), 2), BLANK())
+
+// Measure 20: Bowling Average
+// Formula: Runs Conceded / Wickets
+Bowling Average = 
+VAR Runs = [Runs Conceded]
+VAR Wkts = [Total Wickets]
+RETURN
+IF(Wkts > 0, ROUND(DIVIDE(Runs, Wkts), 2), BLANK())
+
+// Measure 21: Bowling Strike Rate
+// Formula: Legal Balls / Wickets (Number of balls to take a wicket)
+Bowling Strike Rate = 
+VAR Balls = [Legal Balls Bowled]
+VAR Wkts = [Total Wickets]
+RETURN
+IF(Wkts > 0, ROUND(DIVIDE(Balls, Wkts), 2), BLANK())
+
+// Measure 22: Dot Balls Bowled
+Dot Balls Bowled = 
+CALCULATE(
+    COUNTROWS(deliveries_clean),
+    deliveries_clean[wide_runs] = 0,
+    deliveries_clean[noball_runs] = 0,
+    deliveries_clean[total_runs] = 0
+)
+
+// Measure 23: Dot Ball Percentage
+Dot Ball Percentage = 
+DIVIDE([Dot Balls Bowled], [Legal Balls Bowled], 0) * 100
+
+
+-- =============================================================================
+-- SECTION 4: HEAD-TO-HEAD PLAYER COMPARISON MEASURES (PAGE 4)
+-- Requires disconnected slicer tables: 'Player A Slicer' and 'Player B Slicer'
+-- =============================================================================
+
+// Measure 24: Player 1 Selected Name
+Player 1 Name = 
+SELECTEDVALUE('Player1_Selection'[Player], "Select Player 1")
+
+// Measure 25: Player 2 Selected Name
+Player 2 Name = 
+SELECTEDVALUE('Player2_Selection'[Player], "Select Player 2")
+
+// Measure 26: Player 1 Total Runs
+Player 1 Total Runs = 
+CALCULATE(
+    [Total Batting Runs],
+    TREATAS(VALUES('Player1_Selection'[Player]), deliveries_clean[batsman])
+)
+
+// Measure 27: Player 2 Total Runs
+Player 2 Total Runs = 
+CALCULATE(
+    [Total Batting Runs],
+    TREATAS(VALUES('Player2_Selection'[Player]), deliveries_clean[batsman])
+)
+
+// Measure 28: Runs Difference (Player 1 - Player 2)
+Runs Difference = 
+[Player 1 Total Runs] - [Player 2 Total Runs]
+
+// Measure 29: Player 1 Total Wickets
+Player 1 Total Wickets = 
+CALCULATE(
+    [Total Wickets],
+    TREATAS(VALUES('Player1_Selection'[Player]), deliveries_clean[bowler])
+)
+
+// Measure 30: Player 2 Total Wickets
+Player 2 Total Wickets = 
+CALCULATE(
+    [Total Wickets],
+    TREATAS(VALUES('Player2_Selection'[Player]), deliveries_clean[bowler])
+)
+
+// Measure 31: Player 1 Economy Rate
+Player 1 Economy Rate = 
+CALCULATE(
+    [Bowling Economy Rate],
+    TREATAS(VALUES('Player1_Selection'[Player]), deliveries_clean[bowler])
+)
+
+// Measure 32: Player 2 Economy Rate
+Player 2 Economy Rate = 
+CALCULATE(
+    [Bowling Economy Rate],
+    TREATAS(VALUES('Player2_Selection'[Player]), deliveries_clean[bowler])
+)

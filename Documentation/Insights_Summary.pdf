@@ -1,0 +1,623 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 7124 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F2 18 Tf
+0.06 0.09 0.16 rg
+50 770 Td
+(KEY ANALYTICAL INSIGHTS & FINDINGS) Tj
+ET
+BT
+/F1 11 Tf
+1.0 0.42 0.0 rg
+50 748 Td
+(Empirical Discoveries from 13 Seasons of IPL Cricket \(2008-2020\)) Tj
+ET
+1.0 0.42 0.0 rg
+50 734 495 1.5 re f
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 705 Td
+(1. Tournament Hall of Fame \(2008-2020\)) Tj
+ET
+0.85 0.88 0.92 rg
+50 700 495 1 re f
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 686 Td
+(- All-Time Highest Run Scorer: Virat Kohli \(5,888 runs in 192 matches, 38.23 average,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 672 Td
+(130.84 strike rate, 506 fours, 202 sixes\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 655 Td
+(- All-Time Highest Wicket Taker: Lasith Malinga \(170 wickets in 122 matches, 7.11 economy,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 641 Td
+(19.71 average, 1,144 dot balls\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 624 Td
+(- Most Explosive Power Hitter: Andre Russell \(Strike Rate: 182.33 off 832 balls faced; 129) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 610 Td
+(sixes vs 105 fours\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 593 Td
+(- Highest Career Batting Average: David Warner \(42.72 average, 5,254 runs in 142 matches,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 579 Td
+(141.54 strike rate\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 562 Td
+(- Most Miserly Bowler: Sunil Narine \(6.79 economy rate across 465.2 overs; 1,038 dot balls) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 548 Td
+(bowled\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 531 Td
+(- Most Centuries \(100s\): Chris Gayle \(6 centuries, including the world-record 175* off 66) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 517 Td
+(balls in 2013\).) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 500 Td
+(- Most Sixes \(6s\): Chris Gayle \(349 sixes, averaging 2.64 sixes per match\).) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 475 Td
+(2. Longitudinal Scoring & Tournament Evolution) Tj
+ET
+0.85 0.88 0.92 rg
+50 470 495 1 re f
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 456 Td
+(Analysis of run rates across 13 editions shows a distinct structural transformation in) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 442 Td
+(Twenty20 batting:) Tj
+ET
+0.06 0.09 0.16 rg
+50 405 495 17 re f
+BT
+/F2 8.5 Tf
+1 1 1 rg
+54 409 Td
+(IPL Season) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+124 409 Td
+(Matches) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+189 409 Td
+(Total Runs) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+269 409 Td
+(Total Wickets) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+349 409 Td
+(Tournament Run Rate) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+449 409 Td
+(Champion Team) Tj
+ET
+0.85 0.88 0.92 rg
+50 388 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 392 Td
+(2008) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+124 392 Td
+(58) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+189 392 Td
+(17,937) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+269 392 Td
+(687) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 392 Td
+(8.30 RPO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 392 Td
+(Rajasthan Royals) Tj
+ET
+0.95 0.96 0.98 rg
+50 371 495 17 re f
+0.85 0.88 0.92 rg
+50 371 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 375 Td
+(2009) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+124 375 Td
+(57) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+189 375 Td
+(16,088) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+269 375 Td
+(678) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 375 Td
+(7.42 RPO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 375 Td
+(Deccan Chargers) Tj
+ET
+0.85 0.88 0.92 rg
+50 354 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 358 Td
+(2011) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+124 358 Td
+(73) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+189 358 Td
+(21,154) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+269 358 Td
+(824) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 358 Td
+(7.57 RPO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 358 Td
+(Chennai Super Kings) Tj
+ET
+0.95 0.96 0.98 rg
+50 337 495 17 re f
+0.85 0.88 0.92 rg
+50 337 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 341 Td
+(2013) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+124 341 Td
+(76) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+189 341 Td
+(22,541) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+269 341 Td
+(911) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 341 Td
+(7.62 RPO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 341 Td
+(Mumbai Indians) Tj
+ET
+0.85 0.88 0.92 rg
+50 320 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 324 Td
+(2016) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+124 324 Td
+(60) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+189 324 Td
+(18,862) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+269 324 Td
+(670) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 324 Td
+(8.61 RPO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 324 Td
+(Sunrisers Hyderabad) Tj
+ET
+0.95 0.96 0.98 rg
+50 303 495 17 re f
+0.85 0.88 0.92 rg
+50 303 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 307 Td
+(2018) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+124 307 Td
+(60) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+189 307 Td
+(20,706) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+269 307 Td
+(727) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 307 Td
+(8.65 RPO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 307 Td
+(Chennai Super Kings) Tj
+ET
+0.85 0.88 0.92 rg
+50 286 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 290 Td
+(2020) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+124 290 Td
+(60) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+189 290 Td
+(19,352) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+269 290 Td
+(737) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 290 Td
+(8.45 RPO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 290 Td
+(Mumbai Indians) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 276 Td
+(Key Finding: Tournament run rates rose from 7.42 RPO in 2009 to a peak of 8.65 RPO in 2018.) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 262 Td
+(Boundary frequency accelerated from 1 boundary every 6.8 balls in 2009 to 1 boundary every) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 248 Td
+(5.4 balls in 2018.) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 220 Td
+(3. Toss Strategy: The Evolution of Chasing) Tj
+ET
+0.85 0.88 0.92 rg
+50 215 495 1 re f
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 201 Td
+(In the inaugural 2008 season, captains chose to field first in only 44.8% of matches. By) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 187 Td
+(2016-2019, fielding first became the dominant strategy \(exceeding 75% of all toss) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 173 Td
+(decisions\). Teams chasing won 53.2% of all completed IPL matches across 13 seasons, driven) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 159 Td
+(by dew factors, known run-rate targets, and aggressive death-overs batting.) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 131 Td
+(4. Player Head-to-Head Discoveries) Tj
+ET
+0.85 0.88 0.92 rg
+50 126 495 1 re f
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 112 Td
+(- Virat Kohli vs. Rohit Sharma: Kohli leads in total career volume \(5,888 vs 5,232 runs\)) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 98 Td
+(and batting average \(38.23 vs 31.33\). However, Rohit has hit more sixes \(214 vs 202\) and) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 84 Td
+(holds 5 IPL championship titles as captain compared to Kohli's 0 titles.) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 887 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 770 Td
+(- Jasprit Bumrah vs. Sunil Narine: Narine holds more career wickets up to 2020 \(127 vs) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 756 Td
+(112\) and a superior economy rate \(6.79 vs 7.42\). Bumrah possesses a sharper bowling strike) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 742 Td
+(rate \(18.88 balls per wicket vs Narine's 21.98\), reflecting his role as an elite strike) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 728 Td
+(bowler in the Powerplay and death overs.) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000408 00000 n 
+0000007583 00000 n 
+0000007725 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8662
+%%EOF

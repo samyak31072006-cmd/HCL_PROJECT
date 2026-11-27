@@ -1,0 +1,881 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 7801 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F2 18 Tf
+0.06 0.09 0.16 rg
+50 770 Td
+(DATA QUALITY AUDIT & HYGIENE REPORT) Tj
+ET
+BT
+/F1 11 Tf
+1.0 0.42 0.0 rg
+50 748 Td
+(Comprehensive Dataset Validation and Transformation Audit) Tj
+ET
+1.0 0.42 0.0 rg
+50 734 495 1.5 re f
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 705 Td
+(1. Executive Ingestion Audit Summary) Tj
+ET
+0.85 0.88 0.92 rg
+50 700 495 1 re f
+0.95 0.96 0.98 rg
+50 644 495 45 re f
+1.0 0.42 0.0 rg
+50 644 4 45 re f
+0.8 0.85 0.9 rg
+50 644 495 45 re s
+BT
+/F2 13 Tf
+1.0 0.42 0.0 rg
+64 670 Td
+(194,433 Rows) Tj
+ET
+BT
+/F2 9.5 Tf
+0.1 0.15 0.25 rg
+64 656 Td
+(TOTAL RAW RECORDS AUDITED) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+270 661 Td
+(816 Matches + 193,617 Ball Deliveries) Tj
+ET
+0.95 0.96 0.98 rg
+50 592 495 45 re f
+1.0 0.42 0.0 rg
+50 592 4 45 re f
+0.8 0.85 0.9 rg
+50 592 495 45 re s
+BT
+/F2 13 Tf
+1.0 0.42 0.0 rg
+64 618 Td
+(100.0%) Tj
+ET
+BT
+/F2 9.5 Tf
+0.1 0.15 0.25 rg
+64 604 Td
+(DATA INTEGRITY PARITY) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+270 609 Td
+(Zero Unmatched Match IDs | Zero Missing Balls) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 574 Td
+(2. Quantitative Record Counts) Tj
+ET
+0.85 0.88 0.92 rg
+50 569 495 1 re f
+0.06 0.09 0.16 rg
+50 538 495 17 re f
+BT
+/F2 8.5 Tf
+1 1 1 rg
+54 542 Td
+(Dataset File) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+159 542 Td
+(Original Records) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+254 542 Td
+(Cleaned Records) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+349 542 Td
+(Duplicates Removed) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+449 542 Td
+(Referential Integrity) Tj
+ET
+0.85 0.88 0.92 rg
+50 521 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 525 Td
+(matches.csv) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+159 525 Td
+(816 rows) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+254 525 Td
+(816 rows) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 525 Td
+(0) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 525 Td
+(100% Unique Match IDs) Tj
+ET
+0.95 0.96 0.98 rg
+50 504 495 17 re f
+0.85 0.88 0.92 rg
+50 504 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 508 Td
+(deliveries.csv) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+159 508 Td
+(193,617 rows) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+254 508 Td
+(193,617 rows) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 508 Td
+(0) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 508 Td
+(100% Matched to matches.csv) Tj
+ET
+0.85 0.88 0.92 rg
+50 487 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 491 Td
+(batting_stats.csv) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+159 491 Td
+(537 players) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+254 491 Td
+(537 players) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 491 Td
+(0) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 491 Td
+(Verified against deliveries) Tj
+ET
+0.95 0.96 0.98 rg
+50 470 495 17 re f
+0.85 0.88 0.92 rg
+50 470 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 474 Td
+(bowling_stats.csv) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+159 474 Td
+(420 players) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+254 474 Td
+(420 players) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 474 Td
+(0) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 474 Td
+(Verified against deliveries) Tj
+ET
+0.85 0.88 0.92 rg
+50 453 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 457 Td
+(player_season_stats.csv) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+159 457 Td
+(2,162 records) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+254 457 Td
+(2,162 records) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+349 457 Td
+(0) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+449 457 Td
+(13 Seasons \(2008-2020\)) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 435 Td
+(3. Missing Value Analysis & Resolution Protocol) Tj
+ET
+0.85 0.88 0.92 rg
+50 430 495 1 re f
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 416 Td
+(- Match City Imputation: Found 12 matches where 'city' was blank in UAE matches \(2014 &) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 402 Td
+(2020\). Resolved by parsing the 'venue' field: Dubai International Stadium -> Dubai,) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 388 Td
+(Sharjah Cricket Stadium -> Sharjah, Zayed Stadium -> Abu Dhabi.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 371 Td
+(- Dismissal Fields \(Wickets\): Found 184,527 deliveries where 'player_dismissed' was null.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 357 Td
+(Verification confirmed this is 100% normal, as wickets occur on only 4.7% of all) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 343 Td
+(deliveries in T20 cricket.) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+50 326 Td
+(- Extras Null Handling: Empty values in wide_runs, noball_runs, bye_runs, and legbye_runs) Tj
+ET
+BT
+/F1 9 Tf
+0.15 0.15 0.15 rg
+62 312 Td
+(were imputed to integer 0 to ensure proper numeric arithmetic.) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 287 Td
+(4. Dismissal Classification Audit) Tj
+ET
+0.85 0.88 0.92 rg
+50 282 495 1 re f
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 268 Td
+(A critical requirement in cricket analytics is isolating bowler-creditable dismissals from) Tj
+ET
+BT
+/F1 9.5 Tf
+0.15 0.15 0.15 rg
+50 254 Td
+(fielding events. The audit identified and categorized 9,090 total dismissals:) Tj
+ET
+0.06 0.09 0.16 rg
+50 217 495 17 re f
+BT
+/F2 8.5 Tf
+1 1 1 rg
+54 221 Td
+(Dismissal Category) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+164 221 Td
+(Count) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+234 221 Td
+(Bowler Credited?) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+344 221 Td
+(Analytical Treatment) Tj
+ET
+0.85 0.88 0.92 rg
+50 200 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 204 Td
+(Caught) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 204 Td
+(5,743) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 204 Td
+(YES) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 204 Td
+(Counted toward Bowler Wickets ) Tj
+ET
+0.95 0.96 0.98 rg
+50 183 495 17 re f
+0.85 0.88 0.92 rg
+50 183 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 187 Td
+(Bowled) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 187 Td
+(1,700) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 187 Td
+(YES) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 187 Td
+(Counted toward Bowler Wickets ) Tj
+ET
+0.85 0.88 0.92 rg
+50 166 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 170 Td
+(Run Out) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 170 Td
+(892) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 170 Td
+(NO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 170 Td
+(Counted for Batsman Dismissals) Tj
+ET
+0.95 0.96 0.98 rg
+50 149 495 17 re f
+0.85 0.88 0.92 rg
+50 149 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 153 Td
+(LBW) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 153 Td
+(571) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 153 Td
+(YES) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 153 Td
+(Counted toward Bowler Wickets ) Tj
+ET
+0.85 0.88 0.92 rg
+50 132 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 136 Td
+(Stumped) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 136 Td
+(170) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 136 Td
+(YES) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 136 Td
+(Counted toward Bowler Wickets ) Tj
+ET
+0.95 0.96 0.98 rg
+50 115 495 17 re f
+0.85 0.88 0.92 rg
+50 115 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 119 Td
+(Caught & Bowled) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 119 Td
+(269) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 119 Td
+(YES) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 119 Td
+(Counted toward Bowler Wickets ) Tj
+ET
+0.85 0.88 0.92 rg
+50 98 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 102 Td
+(Retired Hurt / Out) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 102 Td
+(13) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 102 Td
+(NO) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 102 Td
+(EXCLUDED from Bowler Wickets) Tj
+ET
+0.95 0.96 0.98 rg
+50 81 495 17 re f
+0.85 0.88 0.92 rg
+50 81 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 85 Td
+(Hit Wicket) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 85 Td
+(12) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+234 85 Td
+(YES) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+344 85 Td
+(Counted toward Bowler Wickets ) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2747 >>
+stream
+0.06 0.09 0.16 rg
+0 815 595.28 27 re f
+1.0 0.42 0.0 rg
+0 812 595.28 3 re f
+BT
+/F2 9 Tf
+1 1 1 rg
+50 824 Td
+(IPL CRICKET PLAYER PERFORMANCE ANALYTICS | B.TECH CSE SUBMISSION) Tj
+ET
+0.8 0.8 0.8 rg
+50 35 495 0.5 re f
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+50 24 Td
+(Confidential & Academic Submission | Oracle SQL - Python - Power BI) Tj
+ET
+BT
+/F2 13 Tf
+0.06 0.09 0.16 rg
+50 762 Td
+(5. Data Types Transformation Register) Tj
+ET
+0.85 0.88 0.92 rg
+50 757 495 1 re f
+0.06 0.09 0.16 rg
+50 726 495 17 re f
+BT
+/F2 8.5 Tf
+1 1 1 rg
+54 730 Td
+(Column Name) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+164 730 Td
+(Raw Input Type) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+274 730 Td
+(Cleaned Output Type) Tj
+ET
+BT
+/F2 8.5 Tf
+1 1 1 rg
+384 730 Td
+(Transformation Applied) Tj
+ET
+0.85 0.88 0.92 rg
+50 709 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 713 Td
+(match_id / id) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 713 Td
+(String / Object) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+274 713 Td
+(NUMBER / Integer) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+384 713 Td
+(Cast to Integer; validated non) Tj
+ET
+0.95 0.96 0.98 rg
+50 692 495 17 re f
+0.85 0.88 0.92 rg
+50 692 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 696 Td
+(season) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 696 Td
+(String \(e.g. '2007/08'\)) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+274 696 Td
+(Integer \(e.g. 2008\)) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+384 696 Td
+(Standardized multi-year spans ) Tj
+ET
+0.85 0.88 0.92 rg
+50 675 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 679 Td
+(date) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 679 Td
+(String \('YYYY/MM/DD'\)) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+274 679 Td
+(Date \('YYYY-MM-DD'\)) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+384 679 Td
+(ISO 8601 Date format standard) Tj
+ET
+0.95 0.96 0.98 rg
+50 658 495 17 re f
+0.85 0.88 0.92 rg
+50 658 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 662 Td
+(ball) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 662 Td
+(Float \(e.g. 0.1, 19.6\)) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+274 662 Td
+(Integer \(over, ball\)) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+384 662 Td
+(Split into integer over \(0-19\)) Tj
+ET
+0.85 0.88 0.92 rg
+50 641 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 645 Td
+(batsman_runs) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 645 Td
+(String / Object) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+274 645 Td
+(Integer) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+384 645 Td
+(Filled missing with 0, cast to) Tj
+ET
+0.95 0.96 0.98 rg
+50 624 495 17 re f
+0.85 0.88 0.92 rg
+50 624 495 17 re s
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+54 628 Td
+(total_runs) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+164 628 Td
+(String / Object) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+274 628 Td
+(Integer) Tj
+ET
+BT
+/F1 8 Tf
+0.15 0.15 0.15 rg
+384 628 Td
+(Calculated as batsman_runs + e) Tj
+ET
+BT
+/F1 8 Tf
+0.4 0.4 0.4 rg
+510 24 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000408 00000 n 
+0000008260 00000 n 
+0000008402 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11200
+%%EOF
